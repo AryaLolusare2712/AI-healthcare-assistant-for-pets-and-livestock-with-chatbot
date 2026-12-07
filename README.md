@@ -1,3 +1,7 @@
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 # AI-healthcare-assistant-for-pets-and-livestock-with-chatbot
 
 ## Project contribution
