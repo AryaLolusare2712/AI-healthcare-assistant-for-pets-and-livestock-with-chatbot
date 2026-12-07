@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # AI-healthcare-assistant-for-pets-and-livestock-with-chatbot
 
 ## Project contribution
@@ -83,3 +79,7 @@ jupyter notebook "ai healthcare assistant for pets and livestock with chatbox.ip
 - Include multi-language support 🌍
 
   
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
